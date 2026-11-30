@@ -1,7 +1,7 @@
 <div align="center">
 
 # DarKrypt
-![](https://github.com/darkvoid97/DarKrypt/blob/main/assets/darkrypt-icon.png?raw=true)
+<img src="https://github.com/darkvoid97/DarKrypt/blob/main/assets/darkrypt-icon.png?raw=true" width="250" height="250" alt="DarKrypt Icon"/>
 
 [![Python](https://img.shields.io/badge/python-3.10+-3776AB.svg?logo=python)](https://www.python.org/)
 [![discord.py](https://img.shields.io/badge/DOWNLOAD_HERE-EXE-green.svg)](https://github.com/darkvoid97/DarKrypt/releases)
@@ -29,7 +29,7 @@
   * [5. File Type Detection & Output Path Resolution](#5-file-type-detection--output-path-resolution)
 * [Supported Ciphers & Modes](#supported-ciphers--modes)
 * [Security Considerations](#security-considerations)
-* [Author & License](#author--licence)
+* [Author & License](#author--license)
 
 ## Features
 
