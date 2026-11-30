@@ -201,9 +201,13 @@ During decryption:
 ### 4. Pixel Packing & PNG Metadata Format
 
 1. **Square RGB Grid Calculation**:
+
    * Each pixel stores 3 bytes (`R`, `G`, `B`).
+
    * Total pixels needed: $\lceil \text{len}(\text{encrypted}) / 3 \rceil$.
-   * Square side length: $\max\left(1, \left\lceil \sqrt{\text{pixel\_count}} \right\rceil\right)$.
+
+   * Square side length: $\max\left(1, \left\lceil \sqrt{\text{pixel\\_count}} \right\rceil\right)$
+
    * Remaining bytes up to $\text{size} \times \text{size} \times 3$ are padded with `\x00`.
 
 2. **PNG Metadata (`tEXt` chunk)**:
